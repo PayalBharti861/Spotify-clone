@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: black;
+    color:white;
+}
+.border{
+    border:2px solid red;
+}
+.flex{
+    display:flex;
+}
+.justify-center{
+    justify-content:center;
+}
+.items-center{
+    align-items:center;
+}
+.left{
+    width:25vw;
+    padding:10px;
+}
+.right{
+    width:75vw;
+    
+}
+/* .home{
+   
+} */
+.home ul li{
+    list-style:none;
+    /* width:25px; */
+    display:flex;
+    gap:15px;
+    padding-top:14px;
+    font-weight:bold;
+} 
+.heading{
+    display:flex;
+    gap:15px;
+    width:100%;
+    padding-top:14px;
+    font-weight:bold;
+    align-items: center;
+    font-size:13px;
+}
+.heading svg{
+    width:30px
+}
+.library{
+    min-height: 80vh;
+    position:relative;
+}
+
+.footer{
+    display:flex;
+    font-size:10px;
+    gap:13px;
+    color:grey;
+    position:absolute;
+    bottom:0;
+}
+.right{
+    margin:16px 0px;
+}
+
+.footer a{
+    color:grey;
+}
+.header{
+    display:flex;
+    justify-content: space-between;
+    background-color: rgb(34, 34, 34);
+}
+.header > *{
+    padding:20px;
+    
+}
+
+.spotifyPlaylists{
+    padding: 16px;
+}
+.cardContainer{
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+}
+.card{
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #252525;
+}
+.card > *{
+    padding-top: 10px;
+}
+.card img{
+    width: 100%;
+    object-fit: contain;
+}
